@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Questrial&display=swap');
+#objetivos{
+    width: 100%;
+    min-height: 100vh;
+
+    background-image: url("../assets/imagens/objetivos\ background.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    padding-right: 13%;
+}
+
+#textoObjetivos{
+    width: 40%;
+
+    display: flex;
+    flex-direction: column;
+
+    margin-top: 40px;
+}
+
+.objetivos,
+.objetivos1{
+    font-family: "Bebas Neue", sans-serif;
+    font-size: clamp(45px, 5vw, 70px);
+    font-weight: 300;
+    line-height: 0.9;
+    margin: 0;
+    color: white;
+    position: relative;
+    top: 20px;
+}
+
+.parObjetivos{
+    font-family: "Questrial", sans-serif;
+    font-size: clamp(16px, 1.4vw, 25px);
+    line-height: 1.15;
+    margin-top: 25px;
+    color: white;
+}
+
+@media(max-width: 1024px){
+    #textoObjetivos{
+        width: 45%;
+    }
+}
+
+@media(max-width: 768px){
+    #objetivos{
+        justify-content: center;
+        align-items: flex-start;
+        padding: 120px 8% 0;
+        background-position: left center;
+    }
+
+    #textoObjetivos{
+        width: 100%;
+        margin-top: 0;
+    }
+
+    .objetivos,
+    .objetivos1{
+        font-size: clamp(42px, 12vw, 60px);
+    }
+
+    .parObjetivos{
+        font-size: 16px;
+        line-height: 1.25;
+    }
+}

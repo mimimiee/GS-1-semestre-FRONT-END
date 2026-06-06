@@ -1,0 +1,128 @@
+header {
+    width: 100%;
+    padding: 28px 8%;
+    position: fixed;       
+    top: 0;                
+    left: 0;                
+    z-index: 1000;         
+    background-color: #111; 
+    box-sizing: border-box;
+
+   background-color: rgba(17, 17, 17, 0.75);
+   backdrop-filter: blur(10px);
+   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+   -webkit-backdrop-filter: blur(10px);
+
+
+}
+
+#navbar {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+#nav_logo{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#nav_logo i{
+    font-size: 32px;
+    color: white;
+}
+
+#nav_logo span{
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2rem;
+    letter-spacing: 2px;
+    color: white;
+}
+
+
+
+#nav_list {
+    display: flex;
+    list-style: none;
+    gap: 48px;
+
+}
+
+.nav-item a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+
+.nav-item.active a {
+    color: white;
+    border-bottom: 2px solid #593985; 
+    padding-bottom: 4px;
+
+}
+
+
+#mobile_btn {
+display: none;
+
+}
+
+#mobile_menu {
+display: none;
+
+}
+
+
+
+
+@media screen and (max-width: 1170px) {
+    #nav_list,
+    #navbar .btn-default {
+            display: none;
+
+    }
+
+    #mobile_btn {
+        display: block;
+        border: none;
+        background-color: transparent;
+        font-size: 1.5rem;
+        cursor: pointer;
+
+        color: white !important;
+        position: relative;
+       
+    }
+
+    #mobile_menu.active {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        text-align: center;
+        padding: 20px 14px;
+
+    }   
+
+    #mobile_nav_list{
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin: 12px 0px;
+    }
+
+     #mobile_nav_list .nav-item {
+        list-style: none;
+        text-align: center;
+
+
+     }
+
+
+}
+
+
+

@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&display=swap');
+
+#footer {
+    background: #000;
+    color: #fff;
+    padding: 50px 8% 25px;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.footer_content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.footer_logo {
+    flex: 1;
+    min-width: 250px;
+}
+
+.logo_footer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.logo_footer i {
+    font-size: 42px;
+    color: #fff;
+}
+
+.logo_footer span {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2.3rem;
+    letter-spacing: 2px;
+    color: #fff;
+}
+
+.footer_logo p {
+    max-width: 360px;
+    color: #b8b8b8;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.footer_team {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer_team h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2rem;
+    letter-spacing: 1px;
+    color: #fff;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.footer_team p {
+    color: #cfcfcf;
+    font-size: 0.9rem;
+    margin: 7px 0;
+}
+
+.footer_bottom {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    text-align: center;
+}
+
+.footer_bottom p {
+    color: #8f8f8f;
+    font-size: 0.8rem;
+}
+
+
+@media (max-width: 768px) {
+    #footer {
+        padding: 40px 6% 22px;
+        text-align: center;
+    }
+
+    .footer_content {
+        flex-direction: column;
+        align-items: center;
+        gap: 35px;
+    }
+
+    .footer_logo,
+    .footer_team {
+        min-width: 100%;
+    }
+
+    .logo_footer {
+        justify-content: center;
+    }
+
+    .logo_footer i {
+        font-size: 38px;
+    }
+
+    .logo_footer span {
+        font-size: 2rem;
+    }
+
+    .footer_logo p {
+        max-width: 100%;
+        margin: 0 auto;
+        font-size: 0.9rem;
+    }
+
+    .footer_team h3 {
+        font-size: 1.8rem;
+    }
+
+    .footer_team p {
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo_footer {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .logo_footer i {
+        font-size: 36px;
+    }
+
+    .logo_footer span {
+        font-size: 1.9rem;
+    }
+
+    .footer_team p {
+        font-size: 0.8rem;
+    }
+
+    .footer_bottom p {
+        font-size: 0.7rem;
+    }
+}
